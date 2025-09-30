@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="slider">
+        <div src="img1." class="numberBox" alt="">1</div>
+        <button id="next">Next</button>
+        <button id="prev">Previous</button>
+    </div>
+    <script>
+        let numbers=["img1","img2","img3"];
+        console.log(numbers.length);
+        let currentIndex=0
+
+        let numberBox=document.getElementById("numberbox");
+        let preBtn=document.getElementById("prev");
+        let nextBtn=document.getElementById("next");
+        extBtn.addEventListener("click" , ()=>{
+            currentIndex=(currentIndex + 1) % numbers.length;
+            //0=0+1=1 % 5 = 1
+            numberBox.src=numbers[currentIndex];
+        })
+
+       prevbtn.addEventListener("click",()=>{
+        currentIndex=(currentIndex -1 + Image.length)% Image.length;
+        //3 =5%3=2
+        display.src=image[currentIndex]
+       })
+       setIntervalInterval(() => {
+        currentIndex=(currentIndex+1) % image.length; //1
+        display.src=image[currentIndex];
+       },2000);
+       
